@@ -11,7 +11,7 @@ Part 4 - DatacenterConfig.java
 Part 5 - Main.java
 
 ## How to run: 
-To run the system' compile amd execute 'Main.java'.
+To run the system, compile amd execute 'Main.java'.
 
 Compile:
 javac *.java
